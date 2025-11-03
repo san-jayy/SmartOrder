@@ -1,0 +1,393 @@
+2025:21:51 07:21:51.071 [main] INFO  c.s.o.OrderServiceApplication - Starting OrderServiceApplication using Java 17.0.12 with PID 16632 (C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service\target\classes started by Sanjay in C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service)
+2025:21:51 07:21:51.078 [main] INFO  c.s.o.OrderServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025:21:52 07:21:52.742 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025:21:52 07:21:52.966 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 202 ms. Found 1 JPA repository interface.
+2025:21:53 07:21:53.350 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=4259c37c-2c4e-3303-a692-9ce54a92cf8f
+2025:21:54 07:21:54.513 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9001 (http)
+2025:21:54 07:21:54.532 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9001"]
+2025:21:54 07:21:54.535 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025:21:54 07:21:54.536 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025:21:54 07:21:54.624 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025:21:54 07:21:54.624 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3481 ms
+2025:21:55 07:21:55.428 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025:21:55 07:21:55.716 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:0106aec3-e0ca-4aaa-8cf6-19356eac8ae5 user=SA
+2025:21:55 07:21:55.718 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025:21:55 07:21:55.780 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025:21:55 07:21:55.869 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2025:21:55 07:21:55.937 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025:21:56 07:21:56.363 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025:21:56 07:21:56.485 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025:21:57 07:21:57.450 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025:21:57 07:21:57.495 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025:21:58 07:21:58.007 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025:21:58 07:21:58.840 [main] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025:21:58 07:21:58.890 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025:21:58 07:21:58.899 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025:21:58 07:21:58.991 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025:21:59 07:21:59.019 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025:21:59 07:21:59.025 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:21:59 07:21:59.036 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025:21:59 07:21:59.036 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025:21:59 07:21:59.036 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025:21:59 07:21:59.036 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025:21:59 07:21:59.036 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025:21:59 07:21:59.036 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025:21:59 07:21:59.036 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025:21:59 07:21:59.347 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025:21:59 07:21:59.348 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025:21:59 07:21:59.351 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025:21:59 07:21:59.354 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1762177919353 with initial instances count: 0
+2025:21:59 07:21:59.358 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application ORDER-SERVICE with eureka with status UP
+2025:21:59 07:21:59.359 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762177919359, current=UP, previous=STARTING]
+2025:21:59 07:21:59.361 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9001"]
+2025:21:59 07:21:59.362 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:21:59 07:21:59.375 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9001 (http) with context path '/'
+2025:21:59 07:21:59.377 [main] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9001
+2025:21:59 07:21:59.414 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:21:59 07:21:59.514 [main] INFO  c.s.o.OrderServiceApplication - Started OrderServiceApplication in 9.254 seconds (process running for 10.449)
+2025:22:00 07:22:00.406 [AsyncReporter{ZipkinHttpClientSender{http://localhost:9411/api/v2/spans}}] WARN  z.r.i.AsyncReporter$BoundedAsyncReporter - Spans were dropped due to exceptions. All subsequent errors will be logged at FINE level.
+2025:22:00 07:22:00.406 [AsyncReporter{ZipkinHttpClientSender{http://localhost:9411/api/v2/spans}}] WARN  z.r.i.AsyncReporter$BoundedAsyncReporter - Dropped 2 spans due to ConnectException()
+java.net.ConnectException: null
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:574)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:123)
+	at org.springframework.boot.actuate.autoconfigure.tracing.zipkin.ZipkinHttpClientSender.postSpans(ZipkinHttpClientSender.java:60)
+	at org.springframework.boot.actuate.autoconfigure.tracing.zipkin.HttpSender.postSpans(HttpSender.java:69)
+	at org.springframework.boot.actuate.autoconfigure.tracing.zipkin.HttpSender.postSpans(HttpSender.java:41)
+	at zipkin2.reporter.BaseHttpSender.send(BaseHttpSender.java:123)
+	at zipkin2.reporter.internal.AsyncReporter$BoundedAsyncReporter.flush(AsyncReporter.java:266)
+	at zipkin2.reporter.internal.AsyncReporter$Flusher.run(AsyncReporter.java:352)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.net.ConnectException: null
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1055)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:198)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:230)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:206)
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+	at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	... 1 common frames omitted
+Caused by: java.nio.channels.ClosedChannelException: null
+	at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195)
+	at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760)
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:183)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:569)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:185)
+	... 9 common frames omitted
+2025:22:29 07:22:29.362 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025:22:29 07:22:29.362 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025:22:29 07:22:29.362 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025:22:29 07:22:29.363 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025:22:29 07:22:29.363 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025:22:29 07:22:29.363 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: false
+2025:22:29 07:22:29.363 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025:22:29 07:22:29.391 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025:25:11 07:25:11.401 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application ORDER-SERVICE with eureka with status DOWN
+2025:25:11 07:25:11.432 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762178111432, current=DOWN, previous=UP]
+2025:25:11 07:25:11.435 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:25:11 07:25:11.511 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:25:11 07:25:11.603 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025:25:12 07:25:12.068 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025:25:12 07:25:12.159 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025:25:12 07:25:12.310 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025:25:12 07:25:12.364 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025:25:12 07:25:12.396 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025:25:15 07:25:15.415 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025:25:15 07:25:15.466 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - deregister  status: 200
+2025:25:15 07:25:15.468 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025:25:45 07:25:45.412 [main] INFO  c.s.o.OrderServiceApplication - Starting OrderServiceApplication using Java 17.0.12 with PID 12352 (C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service\target\classes started by Sanjay in C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service)
+2025:25:45 07:25:45.417 [main] INFO  c.s.o.OrderServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025:25:48 07:25:48.582 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025:25:48 07:25:48.954 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 347 ms. Found 1 JPA repository interface.
+2025:25:49 07:25:49.417 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=4259c37c-2c4e-3303-a692-9ce54a92cf8f
+2025:25:50 07:25:50.292 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9001 (http)
+2025:25:50 07:25:50.326 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9001"]
+2025:25:50 07:25:50.338 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025:25:50 07:25:50.338 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025:25:50 07:25:50.461 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025:25:50 07:25:50.461 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4920 ms
+2025:25:51 07:25:51.499 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025:25:52 07:25:52.037 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:825d2c82-914f-4b18-93db-18a8c05a5c22 user=SA
+2025:25:52 07:25:52.041 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025:25:52 07:25:52.115 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025:25:52 07:25:52.327 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2025:25:52 07:25:52.458 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025:25:53 07:25:53.078 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025:25:53 07:25:53.218 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025:25:54 07:25:54.340 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025:25:54 07:25:54.385 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025:25:54 07:25:54.912 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025:25:55 07:25:55.886 [main] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025:25:55 07:25:55.941 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025:25:55 07:25:55.950 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025:25:56 07:25:56.066 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025:25:56 07:25:56.106 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025:25:56 07:25:56.112 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:25:56 07:25:56.129 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025:25:56 07:25:56.129 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025:25:56 07:25:56.129 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025:25:56 07:25:56.129 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025:25:56 07:25:56.129 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025:25:56 07:25:56.129 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025:25:56 07:25:56.129 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025:25:56 07:25:56.488 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025:25:56 07:25:56.492 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025:25:56 07:25:56.495 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025:25:56 07:25:56.499 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1762178156498 with initial instances count: 3
+2025:25:56 07:25:56.505 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application ORDER-SERVICE with eureka with status UP
+2025:25:56 07:25:56.506 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762178156506, current=UP, previous=STARTING]
+2025:25:56 07:25:56.508 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:25:56 07:25:56.508 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9001"]
+2025:25:56 07:25:56.525 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9001 (http) with context path '/'
+2025:25:56 07:25:56.526 [main] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9001
+2025:25:56 07:25:56.571 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:25:56 07:25:56.673 [main] INFO  c.s.o.OrderServiceApplication - Started OrderServiceApplication in 12.515 seconds (process running for 14.532)
+2025:30:56 07:30:56.156 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:35:56 07:35:56.232 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:40:56 07:40:56.273 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:45:56 07:45:56.316 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:47:39 07:47:39.774 [http-nio-9001-exec-3] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025:47:39 07:47:39.823 [http-nio-9001-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025:47:40 07:47:40.025 [http-nio-9001-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 201 ms
+2025:47:41 07:47:41.232 [http-nio-9001-exec-3] INFO  c.s.o.service.OrderService - [OrderService] Received order request, for order number: 1235
+2025:47:41 07:47:41.234 [http-nio-9001-exec-3] INFO  c.s.o.service.OrderService - [OrderService] Checking product stock for product ID: 1
+2025:47:44 07:47:44.227 [http-nio-9001-exec-3] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.web.client.HttpClientErrorException$NotFound: 404  on GET request for "http://PRODUCT-SERVICE/products/check-stock/1": [no body]] with root cause
+org.springframework.web.client.HttpClientErrorException$NotFound: 404  on GET request for "http://PRODUCT-SERVICE/products/check-stock/1": [no body]
+	at org.springframework.web.client.HttpClientErrorException.create(HttpClientErrorException.java:112)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:186)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:147)
+	at org.springframework.web.client.RestTemplate.handleResponse(RestTemplate.java:953)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:902)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:801)
+	at org.springframework.web.client.RestTemplate.getForObject(RestTemplate.java:415)
+	at com.sanjaycodes.order_service.service.OrderService.saveOrder(OrderService.java:35)
+	at com.sanjaycodes.order_service.controller.MyOrderController.saveOrders(MyOrderController.java:24)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2025:48:15 07:48:15.980 [http-nio-9001-exec-4] INFO  c.s.o.service.OrderService - [OrderService] Received order request, for order number: 1235
+2025:48:15 07:48:15.980 [http-nio-9001-exec-4] INFO  c.s.o.service.OrderService - [OrderService] Checking product stock for product ID: 1
+2025:48:16 07:48:16.014 [http-nio-9001-exec-4] INFO  c.s.o.service.OrderService - [OrderService] Stock exist saving Order, Order No : 1235
+2025:48:16 07:48:16.268 [http-nio-9001-exec-4] INFO  c.s.o.service.OrderService - [OrderService]  order saved Updating stock for for Product Id: 1
+2025:48:16 07:48:16.301 [http-nio-9001-exec-4] INFO  c.s.o.service.OrderService - [OrderService] Initialing Payment for order number and amount: 1235 99000.0
+2025:48:20 07:48:20.617 [http-nio-9001-exec-4] INFO  c.s.o.service.OrderService - [OrderService] Order Complete Payment success: payment id: 1 amount: 99000.0
+2025:48:38 07:48:38.093 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application ORDER-SERVICE with eureka with status DOWN
+2025:48:38 07:48:38.094 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762179518094, current=DOWN, previous=UP]
+2025:48:38 07:48:38.095 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:48:38 07:48:38.100 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025:48:38 07:48:38.116 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:48:38 07:48:38.146 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025:48:38 07:48:38.166 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025:48:38 07:48:38.182 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025:48:38 07:48:38.194 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025:48:38 07:48:38.560 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025:48:41 07:48:41.561 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025:48:41 07:48:41.581 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - deregister  status: 200
+2025:48:41 07:48:41.582 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025:48:50 07:48:50.821 [main] INFO  c.s.o.OrderServiceApplication - Starting OrderServiceApplication using Java 17.0.12 with PID 16408 (C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service\target\classes started by Sanjay in C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service)
+2025:48:50 07:48:50.824 [main] INFO  c.s.o.OrderServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025:48:53 07:48:53.615 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025:48:53 07:48:53.943 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 310 ms. Found 1 JPA repository interface.
+2025:48:55 07:48:55.353 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=4259c37c-2c4e-3303-a692-9ce54a92cf8f
+2025:48:57 07:48:57.341 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9001 (http)
+2025:48:57 07:48:57.499 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6352 ms
+2025:48:58 07:48:58.473 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025:48:58 07:48:58.879 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:d548d065-9825-48cc-bcc1-94c27a30930e user=SA
+2025:48:58 07:48:58.884 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025:48:59 07:48:59.064 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025:48:59 07:48:59.432 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2025:48:59 07:48:59.597 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025:49:00 07:49:00.599 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025:49:00 07:49:00.771 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025:49:02 07:49:02.105 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025:49:02 07:49:02.162 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025:49:03 07:49:03.360 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025:49:04 07:49:04.577 [main] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025:49:04 07:49:04.674 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025:49:04 07:49:04.683 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025:49:04 07:49:04.812 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025:49:04 07:49:04.850 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025:49:04 07:49:04.856 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:49:04 07:49:04.872 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025:49:04 07:49:04.872 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025:49:04 07:49:04.872 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025:49:04 07:49:04.872 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025:49:04 07:49:04.872 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025:49:04 07:49:04.872 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025:49:04 07:49:04.872 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025:49:05 07:49:05.287 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025:49:05 07:49:05.290 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025:49:05 07:49:05.293 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025:49:05 07:49:05.297 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1762179545296 with initial instances count: 5
+2025:49:05 07:49:05.302 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application ORDER-SERVICE with eureka with status UP
+2025:49:05 07:49:05.303 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762179545303, current=UP, previous=STARTING]
+2025:49:05 07:49:05.305 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:49:05 07:49:05.334 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9001 (http) with context path '/'
+2025:49:05 07:49:05.335 [main] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9001
+2025:49:05 07:49:05.370 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:49:05 07:49:05.473 [main] INFO  c.s.o.OrderServiceApplication - Started OrderServiceApplication in 15.969 seconds (process running for 17.958)
+2025:49:05 07:49:05.475 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application ORDER-SERVICE with eureka with status DOWN
+2025:49:05 07:49:05.475 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762179545475, current=DOWN, previous=UP]
+2025:49:05 07:49:05.476 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:49:05 07:49:05.480 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025:49:05 07:49:05.484 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:49:05 07:49:05.522 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025:49:05 07:49:05.530 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025:49:05 07:49:05.541 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025:49:05 07:49:05.543 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025:49:06 07:49:06.430 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025:49:09 07:49:09.492 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025:49:09 07:49:09.565 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - deregister  status: 200
+2025:49:09 07:49:09.566 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025:49:22 07:49:22.769 [main] INFO  c.s.o.OrderServiceApplication - Starting OrderServiceApplication using Java 17.0.12 with PID 15772 (C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service\target\classes started by Sanjay in C:\Users\Sanjay\Documents\Microservices\SmartOrder\order-service)
+2025:49:22 07:49:22.774 [main] INFO  c.s.o.OrderServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025:49:25 07:49:25.048 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025:49:25 07:49:25.350 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 281 ms. Found 1 JPA repository interface.
+2025:49:25 07:49:25.911 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=4259c37c-2c4e-3303-a692-9ce54a92cf8f
+2025:49:26 07:49:26.727 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9001 (http)
+2025:49:26 07:49:26.766 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9001"]
+2025:49:26 07:49:26.771 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025:49:26 07:49:26.771 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025:49:26 07:49:26.915 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025:49:26 07:49:26.916 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4060 ms
+2025:49:28 07:49:28.928 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025:49:29 07:49:29.438 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:bc22747b-c63e-4d9a-9307-16f66ee03756 user=SA
+2025:49:29 07:49:29.442 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025:49:29 07:49:29.580 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025:49:30 07:49:30.012 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2025:49:30 07:49:30.240 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025:49:31 07:49:31.237 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025:49:31 07:49:31.421 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025:49:33 07:49:33.718 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025:49:33 07:49:33.779 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025:49:35 07:49:35.588 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025:49:36 07:49:36.947 [main] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025:49:37 07:49:37.027 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025:49:37 07:49:37.042 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025:49:37 07:49:37.195 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025:49:37 07:49:37.243 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025:49:37 07:49:37.251 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:49:37 07:49:37.269 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025:49:37 07:49:37.269 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025:49:37 07:49:37.269 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025:49:37 07:49:37.269 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025:49:37 07:49:37.269 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025:49:37 07:49:37.269 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025:49:37 07:49:37.269 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025:49:37 07:49:37.754 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025:49:37 07:49:37.762 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025:49:37 07:49:37.768 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025:49:37 07:49:37.773 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1762179577771 with initial instances count: 5
+2025:49:37 07:49:37.782 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application ORDER-SERVICE with eureka with status UP
+2025:49:37 07:49:37.785 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762179577784, current=UP, previous=STARTING]
+2025:49:37 07:49:37.792 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:49:37 07:49:37.806 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9001"]
+2025:49:37 07:49:37.883 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9001 (http) with context path '/'
+2025:49:37 07:49:37.891 [main] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9001
+2025:49:37 07:49:37.907 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:49:38 07:49:38.121 [main] INFO  c.s.o.OrderServiceApplication - Started OrderServiceApplication in 17.488 seconds (process running for 20.787)
+2025:50:45 07:50:45.158 [http-nio-9001-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025:50:45 07:50:45.161 [http-nio-9001-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025:50:45 07:50:45.172 [http-nio-9001-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 10 ms
+2025:51:58 07:51:58.104 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m28s495ms472µs700ns).
+2025:51:58 07:51:58.122 [http-nio-9001-exec-1] INFO  c.s.o.service.OrderService - [OrderService] Received order request, for order number: 1235
+2025:51:58 07:51:58.123 [http-nio-9001-exec-1] INFO  c.s.o.service.OrderService - [OrderService] Checking product stock for product ID: 1
+2025:51:58 07:51:58.344 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application ORDER-SERVICE with eureka with status DOWN
+2025:51:58 07:51:58.344 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1762179718344, current=DOWN, previous=UP]
+2025:51:58 07:51:58.345 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001: registering service...
+2025:51:58 07:51:58.348 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025:51:58 07:51:58.362 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - registration status: 204
+2025:51:59 07:51:59.382 [http-nio-9001-exec-1] INFO  c.s.o.service.OrderService - [OrderService] Stock exist saving Order, Order No : 1235
+2025:51:59 07:51:59.888 [http-nio-9001-exec-1] INFO  c.s.o.service.OrderService - [OrderService]  order saved Updating stock for for Product Id: 1
+2025:51:59 07:51:59.998 [http-nio-9001-exec-1] INFO  c.s.o.service.OrderService - [OrderService] Initialing Payment for order number and amount: 1235 99000.0
+2025:52:00 07:52:00.452 [http-nio-9001-exec-1] INFO  c.s.o.service.OrderService - [OrderService] Order Complete Payment success: payment id: 2 amount: 99000.0
+2025:52:00 07:52:00.596 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025:52:00 07:52:00.619 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025:52:00 07:52:00.648 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025:52:00 07:52:00.662 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025:52:01 07:52:01.199 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025:52:04 07:52:04.201 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025:52:04 07:52:04.258 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/MSI:order-service:9001 - deregister  status: 200
+2025:52:04 07:52:04.258 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient

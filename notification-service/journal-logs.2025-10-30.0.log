@@ -1,0 +1,659 @@
+2025:56:55 07:56:55.857 [main] INFO  c.s.n.NotificationServiceApplication - Starting NotificationServiceApplication using Java 17.0.12 with PID 20280 (C:\Users\Sanjay\Documents\Microservices\SmartOrder\notification-service\target\classes started by Sanjay in C:\Users\Sanjay\Documents\Microservices\SmartOrder\notification-service)
+2025:56:55 07:56:55.866 [main] INFO  c.s.n.NotificationServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025:56:55 07:56:55.929 [main] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+2025:56:55 07:56:55.930 [main] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=notification-service, profiles=[default], label=null, version=0726568dd4b2d5156b4b8e557a6d8dab9a14b680, state=
+2025:56:57 07:56:57.165 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025:56:57 07:56:57.414 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 230 ms. Found 1 JPA repository interface.
+2025:56:57 07:56:57.943 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=a8f5fcf1-d25b-3e98-bbb4-f82017b59f21
+2025:56:58 07:56:58.770 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9004 (http)
+2025:56:58 07:56:58.792 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9004"]
+2025:56:58 07:56:58.797 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025:56:58 07:56:58.798 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025:56:58 07:56:58.945 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025:56:58 07:56:58.946 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3012 ms
+2025:56:59 07:56:59.201 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025:56:59 07:56:59.568 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:6ae2b873-76dd-4a8e-9883-a489ce59005b user=SA
+2025:56:59 07:56:59.571 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025:56:59 07:56:59.646 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025:56:59 07:56:59.754 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025:56:59 07:56:59.821 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025:57:00 07:57:00.266 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025:57:00 07:57:00.396 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025:57:01 07:57:01.805 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025:57:01 07:57:01.838 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025:57:02 07:57:02.182 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025:57:02 07:57:02.997 [main] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025:57:03 07:57:03.188 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025:57:03 07:57:03.218 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025:57:03 07:57:03.222 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:57:03 07:57:03.233 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025:57:03 07:57:03.234 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025:57:03 07:57:03.234 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025:57:03 07:57:03.234 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025:57:03 07:57:03.234 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025:57:03 07:57:03.234 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025:57:03 07:57:03.234 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025:57:03 07:57:03.604 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025:57:03 07:57:03.607 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025:57:03 07:57:03.610 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025:57:03 07:57:03.611 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1761791223611 with initial instances count: 5
+2025:57:03 07:57:03.617 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application NOTIFICATION-SERVICE with eureka with status UP
+2025:57:03 07:57:03.618 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1761791223618, current=UP, previous=STARTING]
+2025:57:03 07:57:03.620 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9004"]
+2025:57:03 07:57:03.620 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_NOTIFICATION-SERVICE/MSI:notification-service:9004: registering service...
+2025:57:03 07:57:03.654 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9004 (http) with context path '/'
+2025:57:03 07:57:03.655 [main] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9004
+2025:57:03 07:57:03.689 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_NOTIFICATION-SERVICE/MSI:notification-service:9004 - registration status: 204
+2025:57:03 07:57:03.882 [main] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-notification-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = notification-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2025:57:03 07:57:03.984 [main] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025:57:04 07:57:04.269 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025:57:04 07:57:04.269 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025:57:04 07:57:04.269 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1761791224266
+2025:57:04 07:57:04.276 [main] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Subscribed to topic(s): test-events
+2025:57:04 07:57:04.290 [main] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-notification-group-2
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = notification-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2025:57:04 07:57:04.290 [main] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025:57:04 07:57:04.307 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025:57:04 07:57:04.307 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025:57:04 07:57:04.307 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1761791224306
+2025:57:04 07:57:04.308 [main] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Subscribed to topic(s): payment-events
+2025:57:04 07:57:04.335 [main] INFO  c.s.n.NotificationServiceApplication - Started NotificationServiceApplication in 11.952 seconds (process running for 14.067)
+2025:57:05 07:57:05.214 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cluster ID: uNrIwX6AS82RphpMnsH5fA
+2025:57:05 07:57:05.214 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Cluster ID: uNrIwX6AS82RphpMnsH5fA
+2025:57:05 07:57:05.217 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator MSI:9092 (id: 2147483647 rack: null)
+2025:57:05 07:57:05.217 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Discovered group coordinator MSI:9092 (id: 2147483647 rack: null)
+2025:57:05 07:57:05.221 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] (Re-)joining group
+2025:57:05 07:57:05.221 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2025:57:05 07:57:05.270 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Request joining group due to: need to re-join with the given member-id: consumer-notification-group-2-0e368f3c-f5a9-408d-b618-dd2e669f6755
+2025:57:05 07:57:05.270 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: need to re-join with the given member-id: consumer-notification-group-1-698a1d79-f0cf-4457-b24d-a4d0133f2079
+2025:57:05 07:57:05.270 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] (Re-)joining group
+2025:57:05 07:57:05.271 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2025:57:05 07:57:05.288 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully joined group with generation Generation{generationId=66, memberId='consumer-notification-group-1-698a1d79-f0cf-4457-b24d-a4d0133f2079', protocol='range'}
+2025:57:05 07:57:05.288 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Successfully joined group with generation Generation{generationId=66, memberId='consumer-notification-group-2-0e368f3c-f5a9-408d-b618-dd2e669f6755', protocol='range'}
+2025:57:05 07:57:05.308 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Finished assignment for group at generation 66: {consumer-notification-group-1-698a1d79-f0cf-4457-b24d-a4d0133f2079=Assignment(partitions=[test-events-0]), consumer-notification-group-2-0e368f3c-f5a9-408d-b618-dd2e669f6755=Assignment(partitions=[payment-events-0])}
+2025:57:05 07:57:05.367 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Successfully synced group in generation Generation{generationId=66, memberId='consumer-notification-group-2-0e368f3c-f5a9-408d-b618-dd2e669f6755', protocol='range'}
+2025:57:05 07:57:05.367 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully synced group in generation Generation{generationId=66, memberId='consumer-notification-group-1-698a1d79-f0cf-4457-b24d-a4d0133f2079', protocol='range'}
+2025:57:05 07:57:05.369 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Notifying assignor about the new Assignment(partitions=[payment-events-0])
+2025:57:05 07:57:05.369 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Notifying assignor about the new Assignment(partitions=[test-events-0])
+2025:57:05 07:57:05.376 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Adding newly assigned partitions: test-events-0
+2025:57:05 07:57:05.376 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Adding newly assigned partitions: payment-events-0
+2025:57:05 07:57:05.408 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.internals.ConsumerUtils - Setting offset for partition test-events-0 to the committed offset FetchPosition{offset=4, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[MSI:9092 (id: 0 rack: null)], epoch=0}}
+2025:57:05 07:57:05.408 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.internals.ConsumerUtils - Setting offset for partition payment-events-0 to the committed offset FetchPosition{offset=47, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[MSI:9092 (id: 0 rack: null)], epoch=0}}
+2025:57:05 07:57:05.412 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions assigned: [payment-events-0]
+2025:57:05 07:57:05.412 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions assigned: [test-events-0]
+2025:57:30 07:57:30.486 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application NOTIFICATION-SERVICE with eureka with status DOWN
+2025:57:30 07:57:30.487 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1761791250487, current=DOWN, previous=UP]
+2025:57:30 07:57:30.487 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_NOTIFICATION-SERVICE/MSI:notification-service:9004: registering service...
+2025:57:30 07:57:30.493 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Revoke previously assigned partitions payment-events-0
+2025:57:30 07:57:30.494 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Revoke previously assigned partitions test-events-0
+2025:57:30 07:57:30.494 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions revoked: [payment-events-0]
+2025:57:30 07:57:30.494 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions revoked: [test-events-0]
+2025:57:30 07:57:30.495 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Member consumer-notification-group-2-0e368f3c-f5a9-408d-b618-dd2e669f6755 sending LeaveGroup request to coordinator MSI:9092 (id: 2147483647 rack: null) due to the consumer unsubscribed from all topics
+2025:57:30 07:57:30.495 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Member consumer-notification-group-1-698a1d79-f0cf-4457-b24d-a4d0133f2079 sending LeaveGroup request to coordinator MSI:9092 (id: 2147483647 rack: null) due to the consumer unsubscribed from all topics
+2025:57:30 07:57:30.496 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.496 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.497 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Request joining group due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.497 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.497 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Unsubscribed all topics or patterns and assigned partitions
+2025:57:30 07:57:30.497 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Unsubscribed all topics or patterns and assigned partitions
+2025:57:30 07:57:30.499 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.499 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.500 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Request joining group due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.500 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: consumer pro-actively leaving the group
+2025:57:30 07:57:30.512 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_NOTIFICATION-SERVICE/MSI:notification-service:9004 - registration status: 204
+2025:57:30 07:57:30.729 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2025:57:30 07:57:30.729 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025:57:30 07:57:30.729 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2025:57:30 07:57:30.729 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2025:57:30 07:57:30.739 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-notification-group-2 unregistered
+2025:57:30 07:57:30.740 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: Consumer stopped
+2025:57:30 07:57:30.763 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2025:57:30 07:57:30.763 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025:57:30 07:57:30.763 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2025:57:30 07:57:30.764 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2025:57:30 07:57:30.770 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-notification-group-1 unregistered
+2025:57:30 07:57:30.770 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: Consumer stopped
+2025:57:30 07:57:30.773 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025:57:30 07:57:30.822 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025:57:30 07:57:30.829 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025:57:30 07:57:30.836 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025:57:30 07:57:30.838 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025:57:30 07:57:30.839 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025:57:33 07:57:33.846 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025:57:33 07:57:33.846 [DiscoveryClient-%d] WARN  c.n.discovery.TimedSupervisorTask - task supervisor shutting down, can't accept the task
+2025:57:33 07:57:33.855 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_NOTIFICATION-SERVICE/MSI:notification-service:9004 - deregister  status: 200
+2025:57:33 07:57:33.855 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025:00:11 08:00:11.493 [main] INFO  c.s.n.NotificationServiceApplication - Starting NotificationServiceApplication using Java 17.0.12 with PID 25824 (C:\Users\Sanjay\Documents\Microservices\SmartOrder\notification-service\target\classes started by Sanjay in C:\Users\Sanjay\Documents\Microservices\SmartOrder\notification-service)
+2025:00:11 08:00:11.509 [main] INFO  c.s.n.NotificationServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025:00:11 08:00:11.666 [main] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+2025:00:11 08:00:11.666 [main] INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=notification-service, profiles=[default], label=null, version=0726568dd4b2d5156b4b8e557a6d8dab9a14b680, state=
+2025:00:13 08:00:13.578 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025:00:14 08:00:14.029 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 415 ms. Found 1 JPA repository interface.
+2025:00:14 08:00:14.624 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=a8f5fcf1-d25b-3e98-bbb4-f82017b59f21
+2025:00:15 08:00:15.484 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9004 (http)
+2025:00:15 08:00:15.507 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9004"]
+2025:00:15 08:00:15.512 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025:00:15 08:00:15.513 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025:00:15 08:00:15.689 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025:00:15 08:00:15.690 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4018 ms
+2025:00:16 08:00:16.085 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025:00:16 08:00:16.614 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cbe58fbf-d6b3-4bd4-81e9-8e9d65b4964a user=SA
+2025:00:16 08:00:16.617 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025:00:16 08:00:16.701 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025:00:16 08:00:16.992 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025:00:17 08:00:17.131 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025:00:17 08:00:17.812 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025:00:17 08:00:17.963 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025:00:19 08:00:19.634 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025:00:19 08:00:19.688 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025:00:20 08:00:20.204 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025:00:21 08:00:21.224 [main] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025:00:21 08:00:21.420 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025:00:21 08:00:21.467 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025:00:21 08:00:21.474 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:00:21 08:00:21.488 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025:00:21 08:00:21.488 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025:00:21 08:00:21.488 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025:00:21 08:00:21.488 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025:00:21 08:00:21.488 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025:00:21 08:00:21.488 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025:00:21 08:00:21.488 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025:00:22 08:00:22.019 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025:00:22 08:00:22.022 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025:00:22 08:00:22.025 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025:00:22 08:00:22.028 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1761791422027 with initial instances count: 5
+2025:00:22 08:00:22.034 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application NOTIFICATION-SERVICE with eureka with status UP
+2025:00:22 08:00:22.035 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1761791422035, current=UP, previous=STARTING]
+2025:00:22 08:00:22.038 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9004"]
+2025:00:22 08:00:22.038 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_NOTIFICATION-SERVICE/MSI:notification-service:9004: registering service...
+2025:00:22 08:00:22.071 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9004 (http) with context path '/'
+2025:00:22 08:00:22.072 [main] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9004
+2025:00:22 08:00:22.108 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_NOTIFICATION-SERVICE/MSI:notification-service:9004 - registration status: 204
+2025:00:22 08:00:22.300 [main] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-notification-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = notification-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2025:00:22 08:00:22.407 [main] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025:00:22 08:00:22.618 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025:00:22 08:00:22.619 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025:00:22 08:00:22.619 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1761791422616
+2025:00:22 08:00:22.623 [main] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Subscribed to topic(s): payment-events
+2025:00:22 08:00:22.638 [main] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-notification-group-2
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = notification-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2025:00:22 08:00:22.638 [main] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025:00:22 08:00:22.649 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025:00:22 08:00:22.649 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025:00:22 08:00:22.649 [main] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1761791422649
+2025:00:22 08:00:22.650 [main] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Subscribed to topic(s): test-events
+2025:00:22 08:00:22.664 [main] INFO  c.s.n.NotificationServiceApplication - Started NotificationServiceApplication in 15.178 seconds (process running for 16.764)
+2025:00:23 08:00:23.342 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cluster ID: uNrIwX6AS82RphpMnsH5fA
+2025:00:23 08:00:23.342 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Cluster ID: uNrIwX6AS82RphpMnsH5fA
+2025:00:23 08:00:23.343 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator MSI:9092 (id: 2147483647 rack: null)
+2025:00:23 08:00:23.343 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Discovered group coordinator MSI:9092 (id: 2147483647 rack: null)
+2025:00:23 08:00:23.347 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] (Re-)joining group
+2025:00:23 08:00:23.347 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2025:00:23 08:00:23.377 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Request joining group due to: need to re-join with the given member-id: consumer-notification-group-2-641322de-f8dd-4f61-b6fe-095d036d6be5
+2025:00:23 08:00:23.377 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: need to re-join with the given member-id: consumer-notification-group-1-f798cbd2-a936-4cc6-87f9-53f9f0596e87
+2025:00:23 08:00:23.378 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] (Re-)joining group
+2025:00:23 08:00:23.378 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2025:00:23 08:00:23.386 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully joined group with generation Generation{generationId=68, memberId='consumer-notification-group-1-f798cbd2-a936-4cc6-87f9-53f9f0596e87', protocol='range'}
+2025:00:23 08:00:23.386 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Successfully joined group with generation Generation{generationId=68, memberId='consumer-notification-group-2-641322de-f8dd-4f61-b6fe-095d036d6be5', protocol='range'}
+2025:00:23 08:00:23.403 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Finished assignment for group at generation 68: {consumer-notification-group-2-641322de-f8dd-4f61-b6fe-095d036d6be5=Assignment(partitions=[test-events-0]), consumer-notification-group-1-f798cbd2-a936-4cc6-87f9-53f9f0596e87=Assignment(partitions=[payment-events-0])}
+2025:00:23 08:00:23.422 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Successfully synced group in generation Generation{generationId=68, memberId='consumer-notification-group-2-641322de-f8dd-4f61-b6fe-095d036d6be5', protocol='range'}
+2025:00:23 08:00:23.422 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully synced group in generation Generation{generationId=68, memberId='consumer-notification-group-1-f798cbd2-a936-4cc6-87f9-53f9f0596e87', protocol='range'}
+2025:00:23 08:00:23.423 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Notifying assignor about the new Assignment(partitions=[test-events-0])
+2025:00:23 08:00:23.423 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Notifying assignor about the new Assignment(partitions=[payment-events-0])
+2025:00:23 08:00:23.427 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Adding newly assigned partitions: payment-events-0
+2025:00:23 08:00:23.427 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-2, groupId=notification-group] Adding newly assigned partitions: test-events-0
+2025:00:23 08:00:23.442 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.a.k.c.c.internals.ConsumerUtils - Setting offset for partition test-events-0 to the committed offset FetchPosition{offset=4, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[MSI:9092 (id: 0 rack: null)], epoch=0}}
+2025:00:23 08:00:23.441 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.internals.ConsumerUtils - Setting offset for partition payment-events-0 to the committed offset FetchPosition{offset=47, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[MSI:9092 (id: 0 rack: null)], epoch=0}}
+2025:00:23 08:00:23.444 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions assigned: [payment-events-0]
+2025:00:23 08:00:23.445 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions assigned: [test-events-0]
+2025:05:21 08:05:21.529 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:05:27 08:05:27.020 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":1,"orderId":1,"status":"SUCCESS","amount":99000.0}
+2025:05:27 08:05:27.020 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":1,"orderId":1,"status":"SUCCESS","amount":99000.0}
+2025:05:27 08:05:27.139 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:1 amount 99000.0
+2025:05:27 08:05:27.139 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:1 amount 99000.0
+2025:05:32 08:05:32.917 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":2,"orderId":2,"status":"SUCCESS","amount":99000.0}
+2025:05:32 08:05:32.918 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:2 amount 99000.0
+2025:05:32 08:05:32.918 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":2,"orderId":2,"status":"SUCCESS","amount":99000.0}
+2025:05:32 08:05:32.919 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:2 amount 99000.0
+2025:09:25 08:09:25.801 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":3,"orderId":3,"status":"SUCCESS","amount":99000.0}
+2025:09:25 08:09:25.801 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":3,"orderId":3,"status":"SUCCESS","amount":99000.0}
+2025:09:25 08:09:25.807 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:3 amount 99000.0
+2025:09:25 08:09:25.807 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:3 amount 99000.0
+2025:09:30 08:09:30.462 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":4,"orderId":4,"status":"SUCCESS","amount":99000.0}
+2025:09:30 08:09:30.462 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":4,"orderId":4,"status":"SUCCESS","amount":99000.0}
+2025:09:30 08:09:30.463 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:4 amount 99000.0
+2025:09:30 08:09:30.464 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:4 amount 99000.0
+2025:10:21 08:10:21.636 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:15:21 08:15:21.640 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:17:23 08:17:23.264 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":5,"orderId":5,"status":"SUCCESS","amount":99000.0}
+2025:17:23 08:17:23.264 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":5,"orderId":5,"status":"SUCCESS","amount":99000.0}
+2025:17:23 08:17:23.282 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:5 amount 99000.0
+2025:17:23 08:17:23.282 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:5 amount 99000.0
+2025:17:40 08:17:40.453 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":6,"orderId":6,"status":"SUCCESS","amount":99000.0}
+2025:17:40 08:17:40.456 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:6 amount 99000.0
+2025:17:40 08:17:40.453 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":6,"orderId":6,"status":"SUCCESS","amount":99000.0}
+2025:17:40 08:17:40.474 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:6 amount 99000.0
+2025:20:21 08:20:21.654 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:25:21 08:25:21.677 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:30:18 08:30:18.835 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":1,"orderId":1,"status":"SUCCESS","amount":99000.0}
+2025:30:18 08:30:18.835 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":3,"orderId":3,"status":"SUCCESS","amount":99000.0}
+2025:30:18 08:30:18.887 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:3 amount 99000.0
+2025:30:18 08:30:18.887 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:1 amount 99000.0
+2025:30:18 08:30:18.891 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":2,"orderId":2,"status":"SUCCESS","amount":99000.0}
+2025:30:18 08:30:18.892 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:2 amount 99000.0
+2025:30:18 08:30:18.893 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":1,"orderId":1,"status":"SUCCESS","amount":99000.0}
+2025:30:18 08:30:18.978 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:1 amount 99000.0
+2025:30:19 08:30:19.069 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":3,"orderId":3,"status":"SUCCESS","amount":99000.0}
+2025:30:19 08:30:19.088 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:3 amount 99000.0
+2025:30:19 08:30:19.091 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Message : {"paymentId":2,"orderId":2,"status":"SUCCESS","amount":99000.0}
+2025:30:19 08:30:19.098 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  c.s.n.config.KafkaConfig - Received Payment Notification. payment Id:2 amount 99000.0
+2025:30:21 08:30:21.717 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025:35:21 08:35:21.750 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
